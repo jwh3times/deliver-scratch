@@ -1,0 +1,8 @@
+{
+  "name": "deliver-scratch",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node --test"
+  }
+}
