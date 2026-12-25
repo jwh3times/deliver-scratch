@@ -7,3 +7,4 @@ Small string functions.
 - `countWords(text)` in `src/countWords.mjs`: counts the words separated by whitespace.
 - `reverse(text)` in `src/reverse.mjs`: reverses a string by code point.
 - `repeat(text, count, separator)` in `src/repeat.mjs`: the text repeated, with a separator.
+- `truncate(text, max)` in `src/truncate.mjs`: the text cut to at most `max` characters, ending in `…` when it was cut.
