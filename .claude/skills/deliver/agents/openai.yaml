@@ -1,0 +1,5 @@
+interface:
+  display_name: "Deliver"
+  short_description: "Take a list of tickets to merged"
+policy:
+  allow_implicit_invocation: false

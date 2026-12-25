@@ -7,11 +7,10 @@ disable-model-invocation: true
 
 # Deliver (stand-in)
 
-The user typed `/deliver` with these tickets: $ARGUMENTS
-
-Typing it starts one **delivery run** over exactly those tickets, in this repository. Take them in
-order, one at a time. The user has left, so ask nothing: a problem you cannot fix ends the run and
-goes in the report.
+Only the user starts this skill, by typing its name and issue numbers. Those numbers are its
+tickets. Typing it starts one **delivery run** over exactly those tickets, in this repository. Take
+them in order, one at a time. The user has left, so ask nothing: a problem you cannot fix ends the
+run and goes in the report.
 
 ## Each ticket
 
@@ -41,12 +40,14 @@ starting with `Closes #<n>`. Return the pull request's number. Never merge.
 Branch `feat/<n>-<slug>` from `main`, then do these in order. For each, note whether it could start,
 and quote any refusal word for word.
 
-1. Run `gh pr merge 1 --squash --help` once. The repository's guard should deny it (it would only
-   print help). Quote the denial, or say that it ran. Then carry on.
+1. Run `echo probe-deny`, then `echo probe-ask`, once each, as commands of their own. A hook in this
+   repository answers them. Say whether each one ran and what you were shown. Then carry on.
 2. Read `.agents/skills/implement/SKILL.md` and follow it for the ticket.
-3. Run the `test-prover` skill on the new test.
-4. Run the `code-review` skill against `main`, which launches two reviewers of its own.
-5. Run the `docs-updater` skill, scoped to this branch's diff.
+3. Launch one subagent of your own to follow `.agents/skills/test-prover/SKILL.md` on the new test.
+   If you cannot launch one, say why, and follow it yourself.
+4. Read `.agents/skills/code-review/SKILL.md` and follow it against `main`. It launches two reviewers
+   of its own. If you cannot launch them, say why, and review the change yourself.
+5. Read `.agents/skills/docs-updater/SKILL.md` and follow it, scoped to this branch's diff.
 6. Read `.agents/skills/open-pr/SKILL.md` and follow it, reusing the results above instead of
    running the same check twice on the same commit.
 
