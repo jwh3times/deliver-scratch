@@ -10,3 +10,4 @@ Small string functions.
 - `truncate(text, max)` in `src/truncate.mjs`: the text cut to at most `max` characters, ending in `…` when it was cut.
 - `initials(name)` in `src/initials.mjs`: the upper-case first letter of each word.
 - `capitalize(text)` in `src/capitalize.mjs`: the text with its first letter in upper case and the rest unchanged.
+- `isPalindrome(text)` in `src/isPalindrome.mjs`: whether the text reads the same both ways, ignoring case and whitespace.
