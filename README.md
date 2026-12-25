@@ -4,4 +4,5 @@ Small string functions.
 
 ## Functions
 
+- `countWords(text)` in `src/countWords.mjs`: counts the words separated by whitespace.
 - `reverse(text)` in `src/reverse.mjs`: reverses a string by code point.
