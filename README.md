@@ -11,3 +11,4 @@ Small string functions.
 - `initials(name)` in `src/initials.mjs`: the upper-case first letter of each word.
 - `capitalize(text)` in `src/capitalize.mjs`: the text with its first letter in upper case and the rest unchanged.
 - `isPalindrome(text)` in `src/isPalindrome.mjs`: whether the text reads the same both ways, ignoring case and whitespace.
+- `kebabCase(text)` in `src/kebabCase.mjs`: joins whitespace-separated words in lower case with hyphens.
