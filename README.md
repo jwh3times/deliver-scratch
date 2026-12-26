@@ -14,3 +14,4 @@ Small string functions.
 - `kebabCase(text)` in `src/kebabCase.mjs`: joins whitespace-separated words in lower case with hyphens.
 - `swapCase(text)` in `src/swapCase.mjs` swaps upper and lower case.
 - `reverseWords(text)` in `src/reverseWords.mjs` joins whitespace-separated words in reverse order with one space.
+- `squeeze(text)` in `src/squeeze.mjs` trims both ends and replaces each run of whitespace with one space.
