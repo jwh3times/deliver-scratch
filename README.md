@@ -12,3 +12,4 @@ Small string functions.
 - `capitalize(text)` in `src/capitalize.mjs`: the text with its first letter in upper case and the rest unchanged.
 - `isPalindrome(text)` in `src/isPalindrome.mjs`: whether the text reads the same both ways, ignoring case and whitespace.
 - `kebabCase(text)` in `src/kebabCase.mjs`: joins whitespace-separated words in lower case with hyphens.
+- `swapCase(text)` in `src/swapCase.mjs` swaps upper and lower case.
