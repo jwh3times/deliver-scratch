@@ -13,3 +13,4 @@ Small string functions.
 - `isPalindrome(text)` in `src/isPalindrome.mjs`: whether the text reads the same both ways, ignoring case and whitespace.
 - `kebabCase(text)` in `src/kebabCase.mjs`: joins whitespace-separated words in lower case with hyphens.
 - `swapCase(text)` in `src/swapCase.mjs` swaps upper and lower case.
+- `reverseWords(text)` in `src/reverseWords.mjs` joins whitespace-separated words in reverse order with one space.
