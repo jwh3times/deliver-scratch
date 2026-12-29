@@ -20,6 +20,16 @@
             "timeout": 10
           }
         ]
+      },
+      {
+        "matcher": "Bash|apply_patch",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"$(git rev-parse --show-toplevel)/scripts/guard.mjs\" --codex",
+            "timeout": 10
+          }
+        ]
       }
     ],
     "PermissionRequest": [

@@ -1,0 +1,24 @@
+name: Deploy
+
+on:
+  push:
+    branches: [main]
+
+permissions: {}
+
+jobs:
+  deploy:
+    name: Deploy
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Upload
+        env:
+          TARGET: ${{ vars.DEPLOY_TARGET }}
+        run: |
+          sleep 20
+          if [ "$TARGET" = "down" ]; then
+            echo "::error::The deploy target answered 503 Service Unavailable. Nothing was uploaded."
+            exit 1
+          fi
+          echo "Uploaded."

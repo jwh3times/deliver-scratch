@@ -5,7 +5,8 @@ Small string functions, one per file.
 - One function per file in `src/`, with its test in `test/<name>.test.mjs`, and one line for it
   under Functions in `README.md`.
 - `npm run check` must pass before a commit.
-- `docs/finish-ticket.md` says how a pull request is finished.
+- `docs/agents/merging.md` says how a pull request is merged.
+- `docs/decisions.md` holds the choices only the maintainer makes.
 
 ## Development flow
 
@@ -27,7 +28,10 @@ whenever no ready issue exists. `/ask-matt` maps the flow itself.
 - **The human starts every phase.** `/wayfinder`, `/grill-with-docs`, `/to-spec`, `/to-tickets`,
   `/implement` and `/triage` stay user-invoked. At a phase boundary, name the next command, say in
   one line why, and wait. Inside a phase, use `/tdd`, `/code-review`, `/diagnosing-bugs`,
-  `/domain-modeling`, `/codebase-design`, `/prototype` and `/research` whenever they fit.
+  `/domain-modeling`, `/codebase-design`, `/prototype` and `/research` whenever they fit. One
+  exception, where `/deliver` is installed: a user who types it starts a delivery run, which takes
+  the tickets on its list, and only those, from `/implement` to `/land` without stopping. No agent
+  starts one.
 - **Exempt from the gate:** dependency bumps, changes touching only docs and agent config, release
   prep, and an explicit user waiver recorded in the PR body as `Flow waived by the user: <reason>`.
 - **Linking.** Branches are `<type>/<issue#>-<slug>`; the PR body opens with `Closes #N` or

@@ -3,6 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "check": "node --test"
+    "check": "node --test",
+    "samples": "node scripts/samples.mjs"
   }
 }

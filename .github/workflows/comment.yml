@@ -1,0 +1,28 @@
+name: Comment
+
+on:
+  workflow_dispatch:
+    inputs:
+      number:
+        description: The issue or pull request
+        required: true
+      body:
+        description: The comment
+        required: true
+
+permissions:
+  issues: write
+  pull-requests: write
+
+jobs:
+  comment:
+    name: Comment
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          NUMBER: ${{ inputs.number }}
+          BODY: ${{ inputs.body }}
+        run: gh issue comment "$NUMBER" --body "$BODY"
