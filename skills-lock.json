@@ -15,10 +15,12 @@
       "computedHash": "871d6b95938c51c403e3e0c5c19e836bbeebbd95619da6a80c2bd8f73c2ec56a"
     },
     "deliver": {
-      "source": "jwh3times/skills",
-      "sourceType": "github",
+      "commit": "35b786d7b2ebfe4f2be192965021822f43040916",
+      "computedHash": "115f9ce65f2db26a6f6a7df173b3022b9526ebfea915da90e81fadb50de28a95",
+      "installMode": "copy",
       "skillPath": "skills/deliver/SKILL.md",
-      "computedHash": "84edc0f2a5bee044dbae9cd3d7f268b92b845d72c7fd3adc0801797c05b6b2df"
+      "source": "jwh3times/skills",
+      "sourceType": "github"
     },
     "diagnosing-bugs": {
       "source": "mattpocock/skills",
