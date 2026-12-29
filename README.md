@@ -18,3 +18,4 @@ Small string functions.
 - `countVowels(text)` in `src/countVowels.mjs` counts occurrences of a, e, i, o and u in either case.
 - `padCenter(text, width)` in `src/padCenter.mjs`: the text centred with spaces to `width` characters, any odd space on the right.
 - `banner(text, width)` in `src/banner.mjs`: the text centred with `padCenter` between two lines of `width` equals signs.
+- `isBlank(text)` in `src/isBlank.mjs`: whether the text is empty or holds only whitespace.
