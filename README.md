@@ -16,3 +16,4 @@ Small string functions.
 - `reverseWords(text)` in `src/reverseWords.mjs` joins whitespace-separated words in reverse order with one space.
 - `squeeze(text)` in `src/squeeze.mjs` trims both ends and replaces each run of whitespace with one space.
 - `countVowels(text)` in `src/countVowels.mjs` counts occurrences of a, e, i, o and u in either case.
+- `padCenter(text, width)` in `src/padCenter.mjs`: the text centred with spaces to `width` characters, any odd space on the right.
